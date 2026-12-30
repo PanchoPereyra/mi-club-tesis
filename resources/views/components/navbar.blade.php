@@ -46,7 +46,7 @@
                     Ingresar
                 </a>
                 <a
-                    href="/registro"
+                    href="/register"
                     class="text-center rounded-lg bg-[#0d1424] px-4 py-2 text-sm font-medium text-white hover:bg-emerald-600 transition-colors shadow-sm"
                 >
                     Registro

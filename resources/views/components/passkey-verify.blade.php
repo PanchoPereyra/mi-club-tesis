@@ -1,9 +1,9 @@
 @props([
     'optionsRoute' => 'passkey.login-options',
     'submitRoute' => 'passkey.login',
-    'label' => __('Sign in with a passkey'),
-    'loadingLabel' => __('Authenticating...'),
-    'separator' => __('Or continue with email'),
+    'label' => __('Ingresar con llave de acceso'),
+    'loadingLabel' => __('Ingresando...'),
+    'separator' => __('O ingresá con correo y contraseña'),
 ])
 
 @assets

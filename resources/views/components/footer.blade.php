@@ -172,7 +172,7 @@
                 </a>
             </div>
             <p class="text-center text-xs sm:text-sm text-gray-500">
-                © Diseño Gráfico / Diseño WEB / Luciano Cassano | Desarrollo / Sigma Ingeniería | Todos los derechos
+                © Diseño Gráfico - Diseño WEB: Luciano Cassano | Desarrollo: Sigma Ingeniería | Todos los derechos
                 reservados.
             </p>
         </div>
